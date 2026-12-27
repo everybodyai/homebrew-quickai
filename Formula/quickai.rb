@@ -2,6 +2,7 @@ class Quickai < Formula
   desc "Runs AI models on your own computer, with llama.cpp, Ollama or ComfyUI"
   homepage "https://quickai.everybodyai.dev/"
   url "https://github.com/everybodyai/quickai/releases/download/v0.2.18/quickai-0.2.18-linux-x86_64.tar.gz"
+  version "0.2.18" # Homebrew would read 86.64 out of the file name
   sha256 "9d0157b3063d6dd56666a4635cafef2889286bc8885adf18171485bfac4df052"
   license "MIT"
 
