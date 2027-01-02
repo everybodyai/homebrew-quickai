@@ -1,6 +1,6 @@
 cask "quickai-app" do
-  version "0.2.18"
-  sha256 "7b12d2e165da97dd2c36932c8d038cf13d6d9c1a21606c6af244f567869648c4"
+  version "0.2.19"
+  sha256 "b6debd82cc1c13ddbdc05d6665d14d3b66d8ae420775932ec5d7d05e9c502196"
 
   url "https://github.com/everybodyai/quickai/releases/download/v#{version}/quickai-#{version}-macos-universal.dmg"
   name "QuickAI"
